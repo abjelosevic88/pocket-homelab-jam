@@ -369,7 +369,7 @@ input[type=range] { accent-color: var(--accent); }
 /* ideas */
 .idea-row { align-items: center; }
 .idea-name { display: block; max-width: 100%; padding: 0; border: 0; background: none; color: inherit; font: inherit; font-weight: 650; text-align: left; cursor: text; }
-.idea-name:hover { text-decoration: underline dotted var(--muted); text-underline-offset: 3px; }
+.idea-name:hover { color: var(--accent-ink); }
 .idea-name-input { height: 28px; padding: 0 8px; font-weight: 650; max-width: 420px; }
 .idea-wave-row { display: flex; align-items: center; gap: 10px; margin-top: 6px; }
 .idea-wave { position: relative; flex: 1; min-width: 0; cursor: pointer; touch-action: pan-y; overflow: hidden; }
